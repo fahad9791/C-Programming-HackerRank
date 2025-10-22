@@ -1,0 +1,7 @@
+# depslib dependency file v1.0
+1761161999 source:c:\users\md fahad hossain\desktop\embedded software engineer\hackerrank\playing with characters\main.c
+	<stdio.h>
+	<string.h>
+	<math.h>
+	<stdlib.h>
+
